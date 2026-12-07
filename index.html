@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAF8F3">
+  <title>Little Things — a space for your thoughts</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="intro">
+      <p class="eyebrow">A LITTLE SPACE OF YOUR OWN</p>
+      <h1>Little Things<span aria-hidden="true">.</span></h1>
+      <p class="subtitle">A place for the thoughts you want to keep.</p>
+    </div>
+    <div class="header-actions">
+      <fieldset class="palette-picker">
+        <legend>Choose a note colour</legend>
+        <label class="swatch-option">
+          <input type="radio" name="new-note-colour" value="#F6C9CE" checked aria-label="Pastel Pink">
+          <span class="swatch pink" title="Pastel Pink"></span>
+        </label>
+        <label class="swatch-option">
+          <input type="radio" name="new-note-colour" value="#D9C9F2" aria-label="Lavender">
+          <span class="swatch lavender" title="Lavender"></span>
+        </label>
+        <label class="swatch-option">
+          <input type="radio" name="new-note-colour" value="#CBE5D2" aria-label="Sage Mint">
+          <span class="swatch sage" title="Sage Mint"></span>
+        </label>
+        <label class="swatch-option">
+          <input type="radio" name="new-note-colour" value="#F7E5A9" aria-label="Butter Yellow">
+          <span class="swatch butter" title="Butter Yellow"></span>
+        </label>
+        <label class="swatch-option">
+          <input type="radio" name="new-note-colour" value="#C9DFEF" aria-label="Baby Blue">
+          <span class="swatch blue" title="Baby Blue"></span>
+        </label>
+      </fieldset>
+      <button class="add-note-button" id="add-note" type="button"><span aria-hidden="true">+</span> Add Note</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="canvas-frame" id="canvas-frame" aria-label="Sticky notes canvas">
+      <section class="canvas" id="canvas" aria-label="Your notes"></section>
+    </div>
+    <p class="storage-status" id="storage-status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
