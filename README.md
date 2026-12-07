@@ -99,5 +99,3 @@ Little Things uses browser LocalStorage to automatically preserve your notes, in
 
 **Note:** LocalStorage is browser-specific. Clearing browser data or switching browsers may remove or make your saved notes unavailable. This version does not use cloud synchronisation.
 
----
-
