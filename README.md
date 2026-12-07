@@ -11,9 +11,8 @@ No complicated dashboards. No unnecessary distractions. Just a dotted canvas and
 
 ## ✿ Preview
 
-\<p align="center">   \<img src="assets/preview\.png" alt="Little Things - Digital Sticky Notes Board" width="100%"> \</p>
+![Little Things - Digital Sticky Notes](./assets/preview.png)
 
-*Your own little space for thoughts, reminders and ideas.*
 
 
 ## 🎨 Colour Palette
